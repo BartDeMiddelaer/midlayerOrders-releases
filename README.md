@@ -14,4 +14,8 @@ De installer is niet digitaal ondertekend. Windows SmartScreen kan daarom een wa
 
 ## Bijwerken
 
-Download de nieuwste installer en voer hem uit over je bestaande installatie.
+De app zoekt zelf naar updates, bij het starten en daarna om de zes uur. Staat er een nieuwe versie klaar, dan zie je bovenaan een melding. Klik op **Bijwerken en herstarten**: de app sluit even en opent daarna in de nieuwe versie. Komt het niet uit, kies dan **Later**.
+
+Zelf zoeken kan bij **Instellingen → Updates**.
+
+Gebruik je nog versie 0.1.0? Die kan zichzelf niet bijwerken. Download dan één keer de nieuwste installer en voer hem uit over je bestaande installatie.
