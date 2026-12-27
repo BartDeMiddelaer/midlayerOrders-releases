@@ -1,11 +1,17 @@
 # Midlayer Orders
 
-Desktopapp voor Windows om WooCommerce-bestellingen op te volgen en af te handelen.
+Midlayer Orders is een Windows-app om bestellingen van je WooCommerce-webwinkel op te volgen en te verwerken.
 
-**[Download de nieuwste versie](https://github.com/BartDeMiddelaer/midlayerOrders-releases/releases/latest)** en open het bestand dat eindigt op `-setup.exe`.
+Hier vind je enkel de installers. De broncode staat niet in deze repository.
 
-- Je hebt een licentiesleutel nodig om de app te gebruiken. Vul hem in bij Instellingen → Licenties.
-- Windows kan bij de eerste installatie waarschuwen dat de uitgever onbekend is. Kies dan **Meer informatie** en **Toch uitvoeren**.
-- Is de app geïnstalleerd, dan meldt ze zelf wanneer er een nieuwe versie is. Je kiest zelf wanneer je bijwerkt.
+## Installeren
 
-Deze repo bevat enkel de installers.
+1. Open de [nieuwste versie](https://github.com/BartDeMiddelaer/midlayerOrders-releases/releases/latest).
+2. Download het bestand dat eindigt op `-setup.exe` en voer het uit.
+3. Vul je licentiesleutel in bij **Instellingen → Licenties**. Zonder sleutel toont de app geen bestellingen.
+
+De installer is niet digitaal ondertekend. Windows SmartScreen kan daarom een waarschuwing tonen: kies **Meer info** en daarna **Toch uitvoeren**. Download de app alleen van deze pagina.
+
+## Bijwerken
+
+Download de nieuwste installer en voer hem uit over je bestaande installatie.
