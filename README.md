@@ -25,8 +25,15 @@ Laat de app in beeld staan om bestellingen te volgen; het scherm blijft dan vanz
 
 ## Bijwerken
 
-De app zoekt zelf naar updates, bij het starten en daarna om de zes uur. Staat er een nieuwe versie klaar, dan zie je bovenaan een melding. Klik op Windows op **Bijwerken en herstarten**: de app sluit even en opent daarna in de nieuwe versie. Op Android kies je **Nieuwe versie ophalen** en open je het gedownloade bestand; je gegevens blijven bewaard. Komt het niet uit, kies dan **Later**.
+Vanaf versie 0.2.3 werkt de app zichzelf bij wanneer je ze opent. Je ziet dan op het opstartscherm een balk die toont hoe ver het ophalen staat.
 
-Zelf zoeken kan bij **Instellingen → Updates**.
+- **Windows:** de app installeert de nieuwe versie en opent daarna vanzelf opnieuw.
+- **Android:** de app haalt de nieuwe versie op en Android vraagt of je wilt bijwerken. De eerste keer vraagt Android ook of Midlayer Orders apps mag installeren: sta dat toe. Open de app daarna opnieuw.
 
-Gebruik je nog versie 0.1.0? Die kan zichzelf niet bijwerken. Download dan één keer de nieuwste installer en voer hem uit over je bestaande installatie.
+Je winkel, je licentie en je bestellingen blijven bij een update bewaard.
+
+Tijdens het werk herstart de app nooit vanzelf. Komt er dan een nieuwe versie, dan zie je een melding en kies je zelf **Bijwerken** of **Later**. Zelf zoeken kan bij **Instellingen → Updates**.
+
+Gebruik je versie 0.2.2 of ouder? Die werkt nog niet vanzelf bij: klik één keer op de melding bovenaan (op Android open je daarna het gedownloade bestand). Versie 0.1.0 kan zichzelf helemaal niet bijwerken: download dan één keer de nieuwste installer en voer hem uit over je bestaande installatie.
+
+Op deze pagina staan altijd de nieuwste versie en de twee vorige.
